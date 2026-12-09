@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:26:24.201054",
+  "updated": "2026-12-09T23:39:54.092292",
   "series": {
     "DDR5 16Gb (2Gx8) 4800/5600": [
       {
@@ -5822,7 +5822,7 @@
   "data_integrity": {
     "duplicate_of_spot": true,
     "overlap_keys": 4,
-    "checked_at": "2026-12-09T23:26:24.213333",
+    "checked_at": "2026-12-09T23:39:54.104996",
     "note": "dram_contract URL 與 dram_spot 回傳同一頁；本檔實為現貨表，非合約價"
   }
 }
