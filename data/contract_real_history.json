@@ -470,6 +470,12 @@
         "price": 165.0,
         "change_pct": 24.06,
         "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
+        "price": 165.0,
+        "change_pct": 24.06,
+        "vintage": "2H Oct"
       }
     ],
     "DDR4 16GB SO-DIMM": [
@@ -939,6 +945,12 @@
       },
       {
         "date": "2026-12-08",
+        "price": 310.0,
+        "change_pct": 12.73,
+        "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
         "price": 310.0,
         "change_pct": 12.73,
         "vintage": "2H Oct"
@@ -1414,6 +1426,12 @@
         "price": 170.0,
         "change_pct": 14.87,
         "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
+        "price": 170.0,
+        "change_pct": 14.87,
+        "vintage": "2H Oct"
       }
     ],
     "DDR4 16Gb 2Gx8": [
@@ -1883,6 +1901,12 @@
       },
       {
         "date": "2026-12-08",
+        "price": 54.0,
+        "change_pct": 3.85,
+        "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
         "price": 54.0,
         "change_pct": 3.85,
         "vintage": "2H Oct"
@@ -2358,6 +2382,12 @@
         "price": 27.5,
         "change_pct": 5.77,
         "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
+        "price": 27.5,
+        "change_pct": 5.77,
+        "vintage": "2H Oct"
       }
     ],
     "DDR4 4Gb 256Mx16": [
@@ -2827,6 +2857,12 @@
       },
       {
         "date": "2026-12-08",
+        "price": 16.0,
+        "change_pct": 3.23,
+        "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
         "price": 16.0,
         "change_pct": 3.23,
         "vintage": "2H Oct"
@@ -3302,10 +3338,16 @@
         "price": 15.5,
         "change_pct": 1.97,
         "vintage": "2H Oct"
+      },
+      {
+        "date": "2026-12-09",
+        "price": 15.5,
+        "change_pct": 1.97,
+        "vintage": "2H Oct"
       }
     ]
   },
-  "updated": "2026-12-08T22:22:25.543006",
+  "updated": "2026-12-09T23:26:24.250259",
   "source_heading": "DRAM Contract Price (2H Oct)",
   "price_column": "Session Average",
   "note": "真・DRAM 合約價（TrendForce 頁內獨立表）。★免費層每月月底換一次期別、放的是上個月 2H，所以資料年齡（今天−期別結束日）正常就在 30~61 天；超過 75 天＝該來的月底更新沒來。★這是「期別價」不是日價：periods 一期一筆，series 是逐日快照（同期別內必然相同）。顆粒項（DDR4 16Gb 2Gx8 等）與現貨同口徑可比；模組項（DDR5 8GB SO-DIMM 等）含 PCB/SPD 非純顆粒，不可與顆粒現貨相除。s1b/s3 比值與位元代理自 2026-10-22 起讀 periods，規則見 scripts/contract_period.py。",
@@ -3335,11 +3377,11 @@
     {
       "period": "2H Oct",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     }
   ],
   "vintage": "2H Oct",
-  "vintage_span_days": 8,
+  "vintage_span_days": 9,
   "periods": {
     "2025-02-2H": {
       "key": "2025-02-2H",
@@ -4332,7 +4374,7 @@
       "start": "2026-10-16",
       "end": "2026-10-31",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "source_updated": "2026-10-30 15:00",
       "source": "live",
       "items": {
@@ -4383,6 +4425,6 @@
   },
   "source_updated": "2026-10-30 15:00",
   "latest_period": "2026-10-2H",
-  "data_age_days": 38,
+  "data_age_days": 39,
   "freshness": "current"
 }
