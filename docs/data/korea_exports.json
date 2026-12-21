@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:38:40.248581",
+  "updated": "2026-12-21T22:51:55.687338",
   "unit": "千美元 (thousand USD)",
   "source": "관세청 수출입무역통계 retrieveTentativeValues.do (品項別×出口)",
   "note": "半導體含記憶體＋系統半導體＋代工，非純記憶體；用於看總量方向與 YoY 轉折",
@@ -1487,6 +1487,20 @@
       "total_yoy": 83.4,
       "semiconductor_yoy": 243.8,
       "semi_share": 48.1
+    },
+    {
+      "ym": "202612",
+      "seg": "D20",
+      "range": "01~20",
+      "total": 78858428,
+      "semiconductor": 39279159,
+      "steel": 2673156,
+      "auto": 3498019,
+      "wireless": 1147773,
+      "computer_peripheral": 5805252,
+      "total_yoy": 83.5,
+      "semiconductor_yoy": 237.3,
+      "semi_share": 49.8
     }
   ]
 }
