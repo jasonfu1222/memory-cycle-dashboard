@@ -1,12 +1,7 @@
 {
-  "updated": "2026-12-22T22:22:02.971084",
+  "updated": "2026-12-23T22:01:47.552765",
   "series": {
     "DDR5 16Gb (2Gx8) 4800/5600": [
-      {
-        "date": "2025-11-14",
-        "price": 24.505,
-        "change_pct": 1.55
-      },
       {
         "date": "2025-11-15",
         "price": 24.505,
@@ -2001,14 +1996,15 @@
         "price": 50.167,
         "price_high": 63.0,
         "change_pct": -1.31
+      },
+      {
+        "date": "2026-12-23",
+        "price": 49.5,
+        "price_high": 63.0,
+        "change_pct": -1.33
       }
     ],
     "DDR4 16Gb (2Gx8) 3200": [
-      {
-        "date": "2025-11-14",
-        "price": 34.373,
-        "change_pct": 1.07
-      },
       {
         "date": "2025-11-15",
         "price": 34.375,
@@ -4011,14 +4007,15 @@
         "price": 66.0,
         "price_high": 94.0,
         "change_pct": -0.38
+      },
+      {
+        "date": "2026-12-23",
+        "price": 65.5,
+        "price_high": 94.0,
+        "change_pct": -0.76
       }
     ],
     "DDR4 8Gb (1Gx8) 3200": [
-      {
-        "date": "2025-11-14",
-        "price": 12.479,
-        "change_pct": 1.57
-      },
       {
         "date": "2025-11-15",
         "price": 12.543,
@@ -6022,6 +6019,12 @@
         "price": 38.56,
         "price_high": 61.0,
         "change_pct": -0.62
+      },
+      {
+        "date": "2026-12-23",
+        "price": 38.3,
+        "price_high": 61.0,
+        "change_pct": -0.67
       }
     ],
     "GDDR6  8Gb": [
@@ -6639,6 +6642,12 @@
       },
       {
         "date": "2026-12-22",
+        "price": 12.683,
+        "price_high": 18.0,
+        "change_pct": 0.78
+      },
+      {
+        "date": "2026-12-23",
         "price": 12.683,
         "price_high": 18.0,
         "change_pct": 0.78
