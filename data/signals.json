@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:31:37.597591",
+  "updated": "2026-12-30T22:38:08.999765",
   "date": "2026-12-30",
   "methodology": "V4",
   "weights": {
@@ -24,7 +24,7 @@
       "6b": 0.375
     }
   },
-  "cycle_score": 3.76,
+  "cycle_score": 3.87,
   "status_color": "green",
   "status_text": "Mid Cycle — 多數訊號正面，持有，密切監控",
   "alerts": [
@@ -203,8 +203,8 @@
       "s1": {
         "weight": 0.1875,
         "source": "auto",
-        "as_of": "2026-12-29",
-        "age_days": 1,
+        "as_of": "2026-12-30",
+        "age_days": 0,
         "bucket": "fresh",
         "oldest_item": "s1a(auto:spot)",
         "items": [
@@ -369,7 +369,7 @@
     "period_change_median_pct": 5.77,
     "spot_vs_contract": {
       "spot_key": "DDR5 16Gb (2Gx8) 4800/5600",
-      "spot_chg_20d_pct": -17.32,
+      "spot_chg_20d_pct": -17.97,
       "contract_period_chg_pct": 5.77,
       "diverging": true,
       "spot_lagging": false,
@@ -409,20 +409,20 @@
     "die_ratios": [
       {
         "pair": "DDR4 16Gb (2Gx8) 3200 ÷ DDR4 16Gb 2Gx8",
-        "spot": 63.625,
+        "spot": 61.75,
         "contract": 54.0,
-        "ratio": 1.178,
-        "spot_date": "2026-12-29",
+        "ratio": 1.144,
+        "spot_date": "2026-12-30",
         "aligned_ratio": 1.538,
         "aligned_window": "2026-10-16~2026-10-31",
         "aligned_spot_mean": 83.039
       },
       {
         "pair": "DDR4 8Gb (1Gx8) 3200 ÷ DDR4 8Gb 1Gx8",
-        "spot": 37.9,
+        "spot": 37.6,
         "contract": 27.5,
-        "ratio": 1.378,
-        "spot_date": "2026-12-29",
+        "ratio": 1.367,
+        "spot_date": "2026-12-30",
         "aligned_ratio": 1.699,
         "aligned_window": "2026-10-16~2026-10-31",
         "aligned_spot_mean": 46.712
@@ -453,9 +453,9 @@
         "ratio": 1.538
       },
       "live": {
-        "spot": 63.625,
-        "spot_date": "2026-12-29",
-        "ratio": 1.178
+        "spot": 61.75,
+        "spot_date": "2026-12-30",
+        "ratio": 1.144
       }
     },
     "pairs": [
@@ -469,9 +469,9 @@
           "ratio": 1.538
         },
         "live": {
-          "spot": 63.625,
-          "spot_date": "2026-12-29",
-          "ratio": 1.178
+          "spot": 61.75,
+          "spot_date": "2026-12-30",
+          "ratio": 1.144
         }
       },
       {
@@ -484,9 +484,9 @@
           "ratio": 1.699
         },
         "live": {
-          "spot": 37.9,
-          "spot_date": "2026-12-29",
-          "ratio": 1.378
+          "spot": 37.6,
+          "spot_date": "2026-12-30",
+          "ratio": 1.367
         }
       }
     ],
@@ -574,10 +574,10 @@
         "period_key": "2025-11-2H",
         "source": "wayback",
         "window": "2025-11-16~2025-11-30",
-        "spot_mean": 39.021,
-        "spot_days": 13,
+        "spot_mean": 39.356,
+        "spot_days": 12,
         "contract": 18.0,
-        "ratio": 2.168
+        "ratio": 2.186
       },
       {
         "period": "2H Dec",
@@ -719,14 +719,14 @@
       "score": 2.0,
       "status": "green",
       "level": 1.538,
-      "detail": "[green] 水準 1.54｜DDR4 16Gb 2Gx8 期別對齊 1.54（2H Oct 2026-10-16~2026-10-31 現貨均 83.039 ÷ 合約 54.0）｜即時 1.18｜資料期別 2H Oct，距期末 60 天（current）"
+      "detail": "[green] 水準 1.54｜DDR4 16Gb 2Gx8 期別對齊 1.54（2H Oct 2026-10-16~2026-10-31 現貨均 83.039 ÷ 合約 54.0）｜即時 1.14｜資料期別 2H Oct，距期末 60 天（current）"
     },
     "if_activated": {
       "basis": "照上面門檻計分、開關打開時的總分（目前開關關著，此列不進總分）",
       "s1b": 6.0,
       "s3": 2.0,
-      "s1": 6.6,
-      "cycle_score": 3.42
+      "s1": 6.9,
+      "cycle_score": 3.48
     }
   },
   "ratio_watch": {
@@ -736,27 +736,27 @@
       {
         "pair": "DDR5 16Gb (2Gx8) 4800/5600 ÷ DDR4 16Gb (2Gx8) 3200",
         "label": "同容量（原程式比的這組）",
-        "ratio": 0.772,
-        "as_of": "2026-12-29",
+        "ratio": 0.784,
+        "as_of": "2026-12-30",
         "window_days": 60,
-        "window_min": 0.704,
+        "window_min": 0.709,
         "window_max": 0.789,
         "n_total": 365
       },
       {
         "pair": "DDR5 16Gb (2Gx8) 4800/5600 ÷ DDR4 8Gb (1Gx8) 3200",
         "label": "異容量（舊階梯疑似照這組校準）",
-        "ratio": 1.297,
-        "as_of": "2026-12-29",
+        "ratio": 1.287,
+        "as_of": "2026-12-30",
         "window_days": 60,
-        "window_min": 1.275,
+        "window_min": 1.287,
         "window_max": 1.419,
         "n_total": 365
       }
     ],
     "ddr4_trend": {
-      "price": 63.625,
-      "chg_20d_pct": -16.01,
+      "price": 61.75,
+      "chg_20d_pct": -17.53,
       "direction": "下跌"
     },
     "release_condition": "s1c 已於 2026-10-22 移除，本層只觀測。若日後要恢復計分，條件是樣本跨越一次 DDR4 價格轉折（由漲轉跌或由跌轉漲）；只累積天數不算——現有歷史全落在 DDR4 停產稀缺的同一種狀態。"
@@ -928,13 +928,13 @@
   },
   "signals": {
     "s1": {
-      "score": 7.0,
+      "score": 7.5,
       "label": "Daily 記憶體現貨報價",
-      "detail": "1a=7.0 | 1b=None",
+      "detail": "1a=7.5 | 1b=None",
       "sub": {
         "1a": {
-          "score": 7.0,
-          "detail": "DDR5 $49.1 | <49.4 5MA ↓ | <53.4 20MA ↓ | death cross"
+          "score": 7.5,
+          "detail": "DDR5 $48.4 | <49.1 5MA ↓ | <52.9 20MA ↓ | death cross | -1.5%"
         },
         "1b": {
           "score": null,
@@ -981,7 +981,7 @@
     "s3": {
       "score": null,
       "label": "現貨÷合約 比值水準",
-      "detail": "開關關閉（11/10 決定是否開啟）｜若啟用：2.0｜[green] 水準 1.54｜DDR4 16Gb 2Gx8 期別對齊 1.54（2H Oct 2026-10-16~2026-10-31 現貨均 83.039 ÷ 合約 54.0）｜即時 1.18｜資料期別 2H Oct，距期末 60 天（current）"
+      "detail": "開關關閉（11/10 決定是否開啟）｜若啟用：2.0｜[green] 水準 1.54｜DDR4 16Gb 2Gx8 期別對齊 1.54（2H Oct 2026-10-16~2026-10-31 現貨均 83.039 ÷ 合約 54.0）｜即時 1.14｜資料期別 2H Oct，距期末 60 天（current）"
     },
     "s4": {
       "score": 2.0,

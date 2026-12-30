@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:31:31.927674",
+  "updated": "2026-12-30T22:37:58.273114",
   "series": {
     "DDR5 16Gb (2Gx8) 4800/5600": [
       {
@@ -1192,7 +1192,7 @@
       },
       {
         "date": "2026-12-30",
-        "price": 92.0
+        "price": 90.0
       }
     ],
     "DDR4 16Gb (2Gx8) eTT": [
@@ -1988,7 +1988,7 @@
       },
       {
         "date": "2026-12-30",
-        "price": 59.0
+        "price": 58.0
       }
     ],
     "DDR4 8Gb (1Gx8) eTT": [
@@ -2386,7 +2386,7 @@
       },
       {
         "date": "2026-12-30",
-        "price": 4.4
+        "price": 4.3
       }
     ],
     "DDR5 8GB SO-DIMM": [
@@ -6774,7 +6774,7 @@
   "data_integrity": {
     "duplicate_of_spot": true,
     "overlap_keys": 4,
-    "checked_at": "2026-12-30T04:31:31.947002",
+    "checked_at": "2026-12-30T22:37:58.283369",
     "note": "dram_contract URL 與 dram_spot 回傳同一頁；本檔實為現貨表，非合約價"
   }
 }
