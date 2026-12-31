@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:50:12.269887",
+  "updated": "2027-01-01T03:36:12.187479",
   "method": "量MoM = (1+台幣營收MoM)/(1+USDTWD月均MoM)/(1+合約價MoM) - 1",
   "caveat": "代理的是利基/消費端的量，非 AI 端；南亞科非純 DDR4，單一報價當分母有誤差；合約價取當月 2H 期別價（免費層無全月均價）",
   "rows": [
@@ -174,6 +174,18 @@
     {
       "code": "2408",
       "name": "南亞科",
+      "from": "2026-10",
+      "to": "2026-11",
+      "price_key": "DDR4 16Gb 2Gx8",
+      "twd_rev_mom_pct": 1.83,
+      "fx_mom_pct": 2.12,
+      "usd_rev_mom_pct": -0.28,
+      "price_mom_pct": 1.85,
+      "bit_proxy_mom_pct": -2.09
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
       "from": "2025-06",
       "to": "2025-07",
       "price_key": "DDR4 8Gb 1Gx8",
@@ -338,6 +350,18 @@
       "usd_rev_mom_pct": 1.5,
       "price_mom_pct": 5.77,
       "bit_proxy_mom_pct": -4.03
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "from": "2026-10",
+      "to": "2026-11",
+      "price_key": "DDR4 8Gb 1Gx8",
+      "twd_rev_mom_pct": 1.83,
+      "fx_mom_pct": 2.12,
+      "usd_rev_mom_pct": -0.28,
+      "price_mom_pct": 1.82,
+      "bit_proxy_mom_pct": -2.06
     },
     {
       "code": "2344",
@@ -510,6 +534,18 @@
     {
       "code": "2344",
       "name": "華邦電",
+      "from": "2026-10",
+      "to": "2026-11",
+      "price_key": "DDR4 16Gb 2Gx8",
+      "twd_rev_mom_pct": 3.95,
+      "fx_mom_pct": 2.12,
+      "usd_rev_mom_pct": 1.8,
+      "price_mom_pct": 1.85,
+      "bit_proxy_mom_pct": -0.05
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
       "from": "2025-06",
       "to": "2025-07",
       "price_key": "DDR4 8Gb 1Gx8",
@@ -674,13 +710,23 @@
       "usd_rev_mom_pct": 2.35,
       "price_mom_pct": 5.77,
       "bit_proxy_mom_pct": -3.23
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "from": "2026-10",
+      "to": "2026-11",
+      "price_key": "DDR4 8Gb 1Gx8",
+      "twd_rev_mom_pct": 3.95,
+      "fx_mom_pct": 2.12,
+      "usd_rev_mom_pct": 1.8,
+      "price_mom_pct": 1.82,
+      "bit_proxy_mom_pct": -0.02
     }
   ],
   "contract_source": "contract_real_history.periods（每月 2H 期別價）",
-  "contract_latest_period": "2026-10-2H",
-  "contract_data_age_days": 60,
+  "contract_latest_period": "2026-11-2H",
+  "contract_data_age_days": 32,
   "contract_freshness": "current",
-  "pending_months": [
-    "2026-11"
-  ]
+  "pending_months": []
 }
